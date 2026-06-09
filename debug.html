@@ -1,0 +1,28 @@
+SELECT * FROM users WHERE username='' OR '1'='1' AND password='123'<br>
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Vulnerable Login Page</title>
+</head>
+<body>
+
+<h2>SQL Injection Test Login</h2>
+
+<form method="POST">
+
+Username:
+<input type="text" name="username">
+<br><br>
+
+Password:
+<input type="text" name="password">
+<br><br>
+
+<input type="submit" name="login" value="Login">
+
+</form>
+
+<h3>Invalid Credentials</h3>
+
+</body>
+</html>
